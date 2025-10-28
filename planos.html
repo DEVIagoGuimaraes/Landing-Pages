@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos e Preços | Newsletter</title>
+    <!-- Inclui o CSS Base/Global -->
+    <link rel="stylesheet" href="style.css"> 
+    <!-- Inclui o CSS Específico da Página de Planos -->
+    <link rel="stylesheet" href="planos.css">
+    <!-- Tailwind CDN para classes de utilidade complexas e layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Mapeamento de cores customizadas para Tailwind */
+        :root {
+            --tw-bg-card: var(--card);
+            --tw-border-border: var(--border);
+            --tw-text-foreground: var(--foreground);
+            --tw-text-muted-foreground: var(--muted-foreground);
+            --tw-bg-primary-10: hsl(239 84% 67% / 0.1);
+            --tw-text-primary: var(--primary);
+            --tw-bg-muted: var(--input);
+        }
+        /* Aplica o estilo de fundo do body do style.css e garante a cor do texto */
+        body {
+            background: var(--body-gradient); 
+            color: var(--foreground);
+        }
+    </style>
+</head>
+<body>
+    <script src="main.js"></script>
+    <!-- Barra de Navegação (Replicada do index.html) -->
+    <fieldset class="barra">
+        <header class="flex-container">
+            <h1 class="titulo-principal">Newsletter</h1>
+            <nav class="button">
+                <button onclick="padrao()">Início</button>
+                <button onclick="serviços()">Serviços</button>
+                <button onclick="contato()">Contato</button>
+                <!-- NOVO BOTÃO DE PLANOS -->
+                <button onclick="planos()">Planos</button>
+            </nav>
+        </header>
+    </fieldset>
+
+    <div class="pt-24 pb-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4">
+                    Planos e Preços Simples
+                    
+                </h1>
+                <p class="text-lg max-w-2xl mx-auto" style="color: var(--muted-foreground);">
+                    Escolha o plano ideal para suas necessidades. Sem taxas ocultas, sem surpresas.
+                </p>
+            </div>
+
+            <!-- Pricing Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                
+                <!-- Dados dos Planos (Convertido de JS para HTML) -->
+                <script>
+                    // Dados do Plano (Oculto, apenas para estrutura mental)
+                    const plansData = [
+                        { name: "Gratuito", price: "R$ 0", period: "para sempre", description: "Perfeito para começar", features: ["1 landing page ativa", "3 templates básicos", "Editor drag & drop", "Domínio LandingHub", "Até 1.000 visitantes/mês", "Marca d'água"], excluded: ["Integrações avançadas", "Domínio personalizado", "Suporte prioritário"], cta: "Começar Grátis", variant: "btn-outline", popular: false },
+                        { name: "Profissional", price: "R$ 49", period: "por mês", description: "Para quem leva a sério", features: ["10 landing pages ativas", "Todos os templates", "Editor avançado", "Domínio personalizado", "Visitantes ilimitados", "Sem marca d'água", "Integrações avançadas", "Relatórios detalhados", "Suporte prioritário"], excluded: [], cta: "Começar Agora", variant: "btn-hero", popular: true },
+                        { name: "Premium", price: "R$ 149", period: "por mês", description: "Para agências e times", features: ["Landing pages ilimitadas", "Todos os templates premium", "Editor profissional", "Múltiplos domínios", "Visitantes ilimitados", "White label completo", "Todas as integrações", "Analytics avançado", "Suporte VIP 24/7", "API de acesso"], excluded: [], cta: "Falar com Vendas", variant: "btn-accent", popular: false }
+                    ];
+                </script>
+
+                <!-- Card Gratuito -->
+                <div class="bg-[var(--card)] border-2 transition-all duration-300 border-[var(--border)] hover:border-[var(--primary)] hover:shadow-lg rounded-[var(--radius)]">
+                    <div class="text-center pb-8 pt-8">
+                        <h3 class="text-2xl font-bold mb-2">Gratuito</h3>
+                        <p class="text-sm mb-4" style="color: var(--muted-foreground);">Perfeito para começar</p>
+                        <div class="space-y-1">
+                            <div class="text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+                                R$ 0
+                            </div>
+                            <div class="text-sm" style="color: var(--muted-foreground);">para sempre</div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4 pb-8 px-8">
+                        <ul class="space-y-3">
+                            <!-- Incluídos -->
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">1 landing page ativa</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">3 templates básicos</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Editor drag & drop</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Domínio LandingHub</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Até 1.000 visitantes/mês</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Marca d'água</span>
+                            </li>
+
+                            <!-- Excluídos -->
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-muted text-muted-foreground" style="background-color: var(--input);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                                </div>
+                                <span class="text-sm text-muted-foreground line-through">Integrações avançadas</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-muted text-muted-foreground" style="background-color: var(--input);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                                </div>
+                                <span class="text-sm text-muted-foreground line-through">Domínio personalizado</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-muted text-muted-foreground" style="background-color: var(--input);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                                </div>
+                                <span class="text-sm text-muted-foreground line-through">Suporte prioritário</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pt-0 p-8">
+                        <button class="w-full h-12 rounded-lg font-bold btn-outline">
+                            Começar Grátis
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Profissional (Mais Popular) -->
+                <div class="relative bg-[var(--card)] border-2 transition-all duration-300 border-[var(--primary)] shadow-xl rounded-[var(--radius)] scale-105 md:scale-110">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+                        <div class="bg-gradient-primary text-[var(--primary-foreground)] shadow-glow px-4 py-1 rounded-full text-xs font-bold flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles mr-1"><path d="M9.939 5.363 8.356 2.373A1.5 1.5 0 0 0 6 3.175L5.704 6.16a1.5 1.5 0 0 1-1.076 1.076L1.674 7.452a1.5 1.5 0 0 0-.799 2.784l2.81 1.488a1.5 1.5 0 0 1 .715 1.63L3.084 17.65a1.5 1.5 0 0 0 2.784 1.458l1.488-2.81a1.5 1.5 0 0 1 1.63-.715L12.062 18.91a1.5 1.5 0 0 0 2.784-1.458l-1.488-2.81a1.5 1.5 0 0 1 .715-1.63l2.81-1.488a1.5 1.5 0 0 0-2.784-2.784l-1.488 2.81a1.5 1.5 0 0 1-1.63.715L6.09 3.084A1.5 1.5 0 0 0 3.306 1.626L2.37 4.61"/></svg>
+                            Mais Popular
+                        </div>
+                    </div>
+                    
+                    <div class="text-center pb-8 pt-8">
+                        <h3 class="text-2xl font-bold mb-2">Profissional</h3>
+                        <p class="text-sm mb-4" style="color: var(--muted-foreground);">Para quem leva a sério</p>
+                        <div class="space-y-1">
+                            <div class="text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+                                R$ 49
+                            </div>
+                            <div class="text-sm" style="color: var(--muted-foreground);">por mês</div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pb-8 px-8">
+                        <ul class="space-y-3">
+                            <!-- Incluídos -->
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">10 landing pages ativas</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Todos os templates</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Editor avançado</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Domínio personalizado</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Visitantes ilimitados</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Sem marca d'água</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Integrações avançadas</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Relatórios detalhados</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Suporte prioritário</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pt-0 p-8">
+                        <button class="w-full h-12 rounded-lg font-bold btn-hero">
+                            Começar Agora
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Premium -->
+                <div class="bg-[var(--card)] border-2 transition-all duration-300 border-[var(--border)] hover:border-[var(--primary)] hover:shadow-lg rounded-[var(--radius)]">
+                    <div class="text-center pb-8 pt-8">
+                        <h3 class="text-2xl font-bold mb-2">Premium</h3>
+                        <p class="text-sm mb-4" style="color: var(--muted-foreground);">Para agências e times</p>
+                        <div class="space-y-1">
+                            <div class="text-5xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+                                R$ 149
+                            </div>
+                            <div class="text-sm" style="color: var(--muted-foreground);">por mês</div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 pb-8 px-8">
+                        <ul class="space-y-3">
+                            <!-- Incluídos -->
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Landing pages ilimitadas</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Todos os templates premium</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Editor profissional</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Múltiplos domínios</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Visitantes ilimitados</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">White label completo</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Todas as integrações</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Analytics avançado</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">Suporte VIP 24/7</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-primary/10 text-[var(--primary)]">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check"><polyline points="20 6 9 17 4 12"/></svg>
+                                </div>
+                                <span class="text-sm text-foreground">API de acesso</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pt-0 p-8">
+                        <button class="w-full h-12 rounded-lg font-bold btn-accent">
+                            Falar com Vendas
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="mt-20 max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-8">Perguntas Frequentes</h2>
+                <div class="space-y-6">
+                    <!-- FAQ 1 -->
+                    <div class="bg-[var(--card)] border-2 border-[var(--border)] rounded-[var(--radius)] p-6">
+                        <h3 class="font-semibold mb-2">Posso mudar de plano depois?</h3>
+                        <p style="color: var(--muted-foreground);" class="text-sm">
+                            Sim! Você pode fazer upgrade ou downgrade do seu plano a qualquer momento. As mudanças são aplicadas imediatamente.
+                        </p>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="bg-[var(--card)] border-2 border-[var(--border)] rounded-[var(--radius)] p-6">
+                        <h3 class="font-semibold mb-2">Como funciona o período de teste?</h3>
+                        <p style="color: var(--muted-foreground);" class="text-sm">
+                            Você pode testar o plano Profissional gratuitamente por 14 dias. Não é necessário cartão de crédito.
+                        </p>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="bg-[var(--card)] border-2 border-[var(--border)] rounded-[var(--radius)] p-6">
+                        <h3 class="font-semibold mb-2">Posso cancelar a qualquer momento?</h3>
+                        <p style="color: var(--muted-foreground);" class="text-sm">
+                            Sim, não há contratos ou períodos de fidelidade. Você pode cancelar quando quiser sem custos adicionais.
+                        </p>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="bg-[var(--card)] border-2 border-[var(--border)] rounded-[var(--radius)] p-6">
+                        <h3 class="font-semibold mb-2">Vocês oferecem descontos para anuidades?</h3>
+                        <p style="color: var(--muted-foreground);" class="text-sm">
+                            Sim! Ao optar pelo pagamento anual, você ganha 2 meses grátis em qualquer plano pago.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+/* Custom Gradient based on --primary in style.css (Purple/Blue Accent) */
+.bg-gradient-primary {
+    background: linear-gradient(90deg, 
+         rgba(230, 148, 48, 1) 0%, 
+         rgba(18, 99, 161, 1) 55%,
+    );
+}
+
+/* Para aplicar o efeito de sombra/brilho no card popular */
+.shadow-glow {
+    box-shadow: 0 0 15px rgba(241, 193, 61, 0.7);
+}
+
+/* Para o texto com gradiente */
+.bg-clip-text {
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Estilos de Botão Customizado (Hero Variant) */
+.btn-hero {
+    background: var(--primary);
+    color: var(--primary-foreground);
+    transition: all 0.2s;
+}
+.btn-hero:hover {
+    background: var(--primary);
+    opacity: 0.9;
+}
+
+/* Estilos de Botão Customizado (Outline Variant) */
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--foreground);
+    transition: all 0.2s;
+}
+.btn-outline:hover {
+    border-color: var(--primary);
+    background: var(--card);
+}
+
+/* Estilos de Botão Customizado (Accent Variant - Premium) */
+.btn-accent {
+    background: var(--card);
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    transition: all 0.2s;
+}
+.btn-accent:hover {
+    background: var(--primary);
+    color: var(--primary-foreground);
+}

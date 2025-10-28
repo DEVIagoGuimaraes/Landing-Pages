@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contato.css"> 
+    <title>Contato | Newsletter</title>
+</head>
+<body>
+  <fieldset class="barra">
+    <header class="flex-container">
+      <h1 class="titulo-principal">Newsletter</h1>
+      <nav class="button">
+        <button onclick="window.location.href='index.html'">Início</button>
+        <button onclick="window.location.href='servicos.html'">Serviços</button>
+        <button onclick="window.location.href='contato.html'">Contato</button>
+        <button onclick="window.location.href='planos.html'">Planos</button>
+      </nav>
+    </header>
+
+    <section id="contact-section" class="contact-section">
+      <div class="contact-header">
+        <h1 class="contact-title">
+          Fale <span class="purple-text">Conosco</span>
+        </h1>
+        <p>Tem alguma dúvida ou sugestão? Estamos aqui para ajudar!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Informações de Contato</h2>
+          <div class="info-card">
+            <a href="mailto:contato@newsletter.com" class="info-link">
+              <span class="icon-box">📧</span> 
+              <div>
+                <h3>Email</h3>
+                <p>contato@newsletter.com</p>
+              </div>
+            </a>
+          </div>
+          <div class="info-card">
+            <a href="tel:+5511999999999" class="info-link">
+              <span class="icon-box">📞</span>
+              <div>
+                <h3>Telefone</h3>
+                <p>+55 11 9999-9999</p>
+              </div>
+            </a>
+          </div>
+          <div class="info-card">
+            <a href="#" class="info-link">
+              <span class="icon-box">📍</span>
+              <div>
+                <h3>Endereço</h3>
+                <p>São Paulo, SP - Brasil</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="contact-form" class="simple-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="1f775380-c0fc-487e-b098-7e06d5a3083a"> 
+            
+            <div class="form-group-grid">
+              <div class="form-group">
+                <label for="c-name">Nome *</label>
+                <input id="c-name" name="name" placeholder="Seu nome completo" required>
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email *</label>
+                <input id="c-email" name="email" type="email" placeholder="seu@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-subject">Assunto</label>
+              <input id="c-subject" name="subject" placeholder="Como podemos ajudar?">
+            </div>
+
+            <div class="form-group">
+              <label for="c-message">Mensagem *</label>
+              <textarea id="c-message" name="message" placeholder="Conte-nos mais sobre sua necessidade..." rows="6" required></textarea>
+            </div>
+            
+            <input type="hidden" name="botcheck" value="">
+
+            <button type="submit" class="btn_submit contact-send-button">
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="faq-section">
+        <h2>Perguntas Frequentes</h2>
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3>Como começar a usar a plataforma?</h3>
+            <p>Basta criar uma conta gratuita e você terá acesso imediato ao editor e aos templates básicos.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Preciso saber programar?</h3>
+            <p>Não! Nossa plataforma é 100% visual. Basta arrastar, soltar e personalizar.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Posso usar meu próprio domínio?</h3>
+            <p>Sim! Nos planos Profissional e Premium você pode conectar seu domínio personalizado.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Como funciona o suporte?</h3>
+            <p>Oferecemos suporte por email, chat e, para planos Premium, telefone 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </fieldset>
+  <script src="main.js"></script>
+</body>
+</html>

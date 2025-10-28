@@ -1,0 +1,158 @@
+/* --- Core Fixed Theme Variables (Base Styles) --- */
+:root {
+  /* Cores Fixas (Dark/Modern Aesthetic) */
+  --background: hsl(222 47% 11%); /* Dark Blue/Black */
+  --foreground: hsl(210 40% 98%); /* Off-White Text */
+  --primary: hsl(38, 83%, 59%);   /* Primary Accent (Purple/Blue) */
+  --primary-foreground: hsl(0 0% 100%);
+  --muted-foreground: hsl(215 20% 65%); /* Muted Text */
+  --border: hsl(217 33% 17%); /* Dark border for components */
+  --card: hsl(222 47% 13%); /* Slightly lighter component background */
+  --input: hsl(217 33% 17%);
+  
+  /* Original Project Gradient (Mix de Laranja e Azul) */
+  --body-gradient: linear-gradient(90deg, 
+    rgba(230, 148, 48, 1) 0%, 
+    rgba(18, 99, 161, 1) 55%, 
+    var(--background) 100% 
+  ); 
+  
+  --radius: 0.75rem;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- Base Styles --- */
+html {
+  height: 100%;
+  width: 100%;
+  /* NOVO: Garante que a barra de rolagem vertical esteja sempre visível */
+  overflow-y: scroll; 
+}
+body {
+  /* Aplica o gradiente como fundo principal */
+  background: var(--body-gradient); 
+  color: var(--foreground);
+  font-family: Arial, sans-serif;
+  padding-top: 80px; 
+}
+
+/* Header and Navigation (Comum a todas as páginas) */
+.barra {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 800px;
+  width: 90%;
+  border: 1px solid var(--border);
+  border-radius: 0 0 var(--radius);
+  padding: 10px 20px;
+  background-color: var(--card); 
+  box-shadow: 0 4px 6px -1px hsl(222 47% 11% / 0.3);
+  z-index: 10;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo-principal {
+  color: var(--primary); /* Título em cor de destaque */
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.button button {
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: 5px;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: var(--transition-smooth);
+}
+
+.button button:hover {
+    opacity: 0.8;
+}
+
+/* Classes de utilidade compartilhadas */
+.purple-text {
+    color: var(--primary); 
+}
+.white-text {
+    color: var(--foreground);
+}
+
+
+/* --- Estilos Específicos da Landing Page (index.html) --- */
+
+main.flex-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background: var(--background); 
+    border-radius: var(--radius);
+}
+
+.conteudo {
+  flex: 1;
+  padding: 20px;
+  text-align: left;
+}
+
+.conteudo h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.conteudo p {
+  color: var(--muted-foreground);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Newsletter Form */
+.student-data {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 300px;
+}
+
+.student-data input,
+.student-data .btn_submit {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+    background-color: var(--input);
+    color: var(--foreground);
+}
+
+.student-data .btn_submit {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  text-transform: uppercase;
+}
+
+.image-container {
+  flex: 1;
+  text-align: center;
+  padding: 20px;
+}
+.image-container img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+}
